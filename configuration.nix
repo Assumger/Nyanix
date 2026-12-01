@@ -55,6 +55,10 @@
   # preferencias de las aplicaciones gráficas
   programs.dconf.enable = true;
 
+  # gestionar las claves ssh con openssh
+  services.gnome.gcr-ssh-agent.enable = false;
+  programs.ssh.startAgent = true;
+
   # inicio de sesión
   services.greetd = {
     enable = true;

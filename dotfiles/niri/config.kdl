@@ -25,7 +25,7 @@ layout {
 }
 
 // fondo de pantalla
-spawn-sh-at-startup "exec swaybg -i \"$HOME/fondos_pantalla/rezeCM.jpg\" -m fill"
+spawn-sh-at-startup "exec swaybg -i \"$HOME/fondos_pantalla/50AE671D-D42C-46A2-AE2F-AB4B712BBF3B.png\" -m fill"
 
 animations {
   on

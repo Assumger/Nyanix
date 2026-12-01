@@ -52,6 +52,8 @@
   # escritorio
   programs.niri.enable = true;
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
+  # preferencias de las aplicaciones gráficas
+  programs.dconf.enable = true;
 
   # inicio de sesión
   services.greetd = {

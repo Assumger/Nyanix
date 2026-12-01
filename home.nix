@@ -27,7 +27,10 @@
   ];
 
   # bloqueo de pantalla
-  programs.swaylock.enable = true;
+  programs.swaylock = {
+    enable = true;
+    package = import ./paquetes/swaylockNixos.nix { inherit pkgs; };
+  };
 
   xdg.configFile."swaylock/config".source = ./dotfiles/swaylock/config;
 

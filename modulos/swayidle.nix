@@ -1,4 +1,8 @@
-{ pkgs, ... }:
+{ config, pkgs, ... }:
+
+let
+  swaylock = "${config.programs.swaylock.package}/bin/swaylock";
+in
 
 {
   # gestión de inactividad y suspensión
@@ -8,8 +12,8 @@
     timeouts = [
       {
         # bloquear la sesión
-        timeout = 600;
-        command = "${pkgs.swaylock}/bin/swaylock -f";
+        timeout = 300;
+        command = "${swaylock} -f";
       }
       {
         # apagar la pantalla
@@ -25,10 +29,10 @@
 
     events = {
       # bloquear antes de suspender
-      before-sleep = "${pkgs.swaylock}/bin/swaylock -f";
+      before-sleep = "${swaylock} -f";
 
       # atender solicitudes de bloqueo
-      lock = "${pkgs.swaylock}/bin/swaylock -f";
+      lock = "${swaylock} -f";
     };
   };
 }

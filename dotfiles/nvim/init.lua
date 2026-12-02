@@ -3,6 +3,27 @@ vim.opt.termguicolors = true
 vim.opt.background = "dark"
 vim.opt.number = true
 vim.cmd.colorscheme("vim")
+-- colores
+local hi = vim.api.nvim_set_hl
+
+hi(0, "Comment", { fg = "#89939E" })
+hi(0, "Identifier", { fg = "#A3B8D0" })
+hi(0, "PreProc", { fg = "#BBA8D1" })
+hi(0, "Constant", { fg = "#E0A0A0" })
+hi(0, "String", { fg = "#A8C49A" })
+hi(0, "Statement", { fg = "#D4BC91" })
+hi(0, "Type", { fg = "#A3B8D0" })
+hi(0, "Special", { fg = "#BBA8D1" })
+--interfaz
+hi(0, "Directory", { fg = "#A3B8D0" })
+hi(0, "Title", { fg = "#B8B8B8" })
+hi(0, "LineNr", { fg = "#89939E" })
+hi(0, "CursorLineNr", { fg = "#D4D4D4" })
+hi(0, "CursorLine", { bg = "#303030" })
+hi(0, "Visual", { bg = "#404040" })
+hi(0, "NonText", { fg = "#505050" })
+hi(0, "WinSeparator", { fg = "#404040" })
+hi(0, "MatchParen", { bg = "#404040", bold = true })
 
 -- sangría
 vim.opt.expandtab = true

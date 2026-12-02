@@ -25,6 +25,7 @@
     pavucontrol
     libnotify
     vscodium
+    (import ./shell { inherit pkgs; })
   ];
 
   # bloqueo de pantalla
@@ -95,6 +96,7 @@
   gtk = {
     enable = true;
     colorScheme = "dark";
+    gtk4.extraConfig.gtk-interface-color-scheme = "dark";
   };
 
   home.pointerCursor = {

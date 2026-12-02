@@ -49,6 +49,23 @@ require("nvim-tree").setup({
 })
 -- barra de archivos abiertos
 require("bufferline").setup({
+  highlights = {
+    fill = { bg = "#191919" },
+    background = { fg = "#999999", bg = "#191919" },
+    buffer_visible = { fg = "#B8B8B8", bg = "#191919" },
+    buffer_selected = {
+        fg = "#D4D4D4",
+        bg = "#303030",
+        bold = true,
+        italic = false,
+    },
+    indicator_selected = { fg = "#A3B8D0", bg = "#303030" },
+    separator = { fg = "#191919", bg = "#191919" },
+    separator_selected = { fg = "#191919", bg = "#303030" },
+    close_button = { fg = "#999999", bg = "#191919" },
+    close_button_selected = { fg = "#D4D4D4", bg = "#303030" },
+    offset_separator = { fg = "#404040", bg = "#191919" },
+  },
   options = {
     mode = "buffers",
     separator_style = "thin",
@@ -59,6 +76,7 @@ require("bufferline").setup({
     offsets = {
       {
         filetype = "NvimTree",
+        highlight = "NvimTreeNormal",
         text = "Archivos",
         text_align = "left",
         separator = true,

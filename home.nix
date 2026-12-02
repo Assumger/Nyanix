@@ -9,6 +9,7 @@
   # módulos independientes
   imports = [
     ./modulos/swayidle.nix
+    ./modulos/neovim.nix
   ];
 
   # aplicaciones personales

@@ -12,12 +12,12 @@ in
     timeouts = [
       {
         # bloquear la sesión
-        timeout = 300;
+        timeout = 600;
         command = "${swaylock} -f";
       }
       {
         # apagar la pantalla
-        timeout = 601;
+        timeout = 900;
         command = "${pkgs.niri}/bin/niri msg action power-off-monitors";
       }
       {

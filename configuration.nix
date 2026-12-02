@@ -79,7 +79,6 @@
   # herramientas generales
   environment.systemPackages = with pkgs; [
     git
-    neovim
     pciutils
     usbutils
   ];

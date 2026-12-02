@@ -54,3 +54,10 @@ vim.keymap.set("n", "<C-h>", "<C-w>h")
 vim.keymap.set("n", "<C-l>", "<C-w>l")
 -- abrir y cerrar el explorador
 vim.keymap.set("n", "<C-n>", "<cmd>NvimTreeToggle<CR>")
+--abrir terminal
+vim.keymap.set("n", "<A-t>", "<cmd>botright 12new | terminal<CR>")
+-- modo normal desde la terminal
+vim.keymap.set("t", "<Esc><Esc>", "<C-\\><C-n>")
+-- navegar verticalmente entre espacios
+vim.keymap.set("n", "<C-j>", "<C-w>j")
+vim.keymap.set("n", "<C-k>", "<C-w>k")

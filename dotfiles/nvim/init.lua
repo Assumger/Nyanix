@@ -26,7 +26,29 @@ require("nvim-tree").setup({
     },
   },
 })
---
+-- barra de archivos abiertos
+require("bufferline").setup({
+  options = {
+    mode = "buffers",
+    separator_style = "thin",
+    show_close_icon = false,
+    close_command = "bdelete %d",
+    right_mouse_command = "bdelete %d",
+
+    offsets = {
+      {
+        filetype = "NvimTree",
+        text = "Archivos",
+        text_align = "left",
+        separator = true,
+      },
+    },
+  },
+})
+
+-- navegar entre archivos abiertos
+vim.keymap.set("n", "<A-h>", "<cmd>BufferLineCyclePrev<CR>")
+vim.keymap.set("n", "<A-l>", "<cmd>BufferLineCycleNext<CR>")
 -- navegar entre vntanas
 vim.keymap.set("n", "<C-h>", "<C-w>h")
 vim.keymap.set("n", "<C-l>", "<C-w>l")

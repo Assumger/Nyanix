@@ -17,4 +17,7 @@
   xdg.configFile."nvim/init.lua".source =
     config.lib.file.mkOutOfStoreSymlink
       (toString ../dotfiles/nvim/init.lua);
+  # barra de archivos abiertos
+  xdg.dataFile."nvim/site/pack/nyanix/start/bufferline".source =
+    pkgs.vimPlugins.bufferline-nvim;
 }

@@ -60,7 +60,7 @@
   # waybar
   programs.waybar = {
     enable = true;
-    systemd.enable = true;
+    systemd.enable = false;
     systemd.targets = [ "graphical-session.target" ];
   };
 

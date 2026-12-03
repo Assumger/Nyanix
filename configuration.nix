@@ -76,13 +76,22 @@
     extraGroups = [ "wheel" "networkmanager" ];
   };
 
+  # steam
+  programs.steam.enable = true;
+  # permitir los paquetes propietarios de steam
+  nixpkgs.config.allowUnfreePredicate = pkg:
+    builtins.elem (lib.getName pkg) [
+      "steam"
+      "steam-unwrapped"
+    ];
+
   # herramientas generales
   environment.systemPackages = with pkgs; [
     git
     pciutils
     usbutils
-  ];
-  
+  ]; 
+
   # fuentes del escritorio e iconos
   fonts.packages = with pkgs; [
     inter 

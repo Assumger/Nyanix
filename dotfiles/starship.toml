@@ -1,5 +1,5 @@
 add_newline = false
-format = "[](fg:#DDDDDD)$username[](fg:#DDDDDD bg:#C4C4C4)$directory[](fg:#C4C4C4 bg:#ADADAD)$time[](fg:#ADADAD)$line_break$character"
+format = "[](fg:#DDDDDD)$username[](fg:#DDDDDD bg:#C4C4C4)$directory$git_branch[](fg:#C4C4C4 bg:#ADADAD)$time[](fg:#ADADAD)$line_break$character"
 
 [character]
 error_symbol = "[❯](fg:#BEBEBE)"
@@ -10,6 +10,12 @@ format = "[ $path ]($style)"
 style = "bold fg:#292929 bg:#C4C4C4"
 truncate_to_repo = false
 truncation_length = 3
+
+[git_branch]
+format = "[$symbol$branch ]($style)"
+symbol = " "
+style = "bold fg:#292929 bg:#C4C4C4"
+only_attached = true
 
 [time]
 disabled = false

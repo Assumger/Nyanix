@@ -41,7 +41,7 @@
   xdg.configFile."fuzzel/fuzzel.ini".source = ./dotfiles/fuzzel/fuzzel.ini;
 
   # notificaciones por mako
-  services.mako.enable = true;
+  services.mako.enable = false;
 
   xdg.configFile."mako/config".source = ./dotfiles/mako/config;
     

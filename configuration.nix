@@ -85,6 +85,9 @@
       "steam-unwrapped"
     ];
 
+  #  flatpak
+  services.flatpak.enable = true;
+
   # herramientas generales
   environment.systemPackages = with pkgs; [
     git

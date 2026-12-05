@@ -17,13 +17,13 @@ layout {
   }
 
   border {
-    on
-    width 2
-    active-color "#666666"
-    inactive-color "#090909"
+    off
   }
 }
-
+window-rule {
+  match is-focused=false
+  opacity 0.88
+}
 spawn-at-startup "nyanixShell"
 
 // fondo de pantalla

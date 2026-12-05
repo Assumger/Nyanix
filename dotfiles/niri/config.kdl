@@ -23,6 +23,9 @@ layout {
 window-rule {
   match is-focused=false
   opacity 0.88
+  background-effect {
+    blur true
+  }
 }
 spawn-at-startup "nyanixShell"
 
